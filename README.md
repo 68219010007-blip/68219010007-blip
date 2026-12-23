@@ -14,7 +14,7 @@
  
 | ปีการศึกษา | สถานศึกษา | ระดับชั้น / สาขาวิชา | เกรดเฉลี่ย |
 |:---:|:---|:---|:---:|
-| [ปีที่เริ่ม] – ปัจจุบัน | [ชื่อสถานศึกษา] | [ระดับชั้น / สาขาวิชา] | [GPA] |
+| 2569 | [วิทยาลัยเทคนิคกระบี่] | [ปวช2 / เทคโนโลยีสารสนเทศ] | [GPA] |
  
 ## ทักษะ · Skills
  
@@ -31,31 +31,17 @@
  
 **ภาษา:** ไทย (ภาษาแม่) · อังกฤษ ([ระดับ])
  
-## ประสบการณ์ · Experience
- 
-| ช่วงเวลา | ตำแหน่ง / หน้าที่ | หน่วยงาน |
-|:---:|:---|:---|
-| [เดือน/ปี] | [ฝึกงาน / พาร์ตไทม์ / งานอาสา] | [ชื่อหน่วยงาน] |
- 
-## ผลงาน · Projects
- 
-| โครงการ | เทคโนโลยี | รายละเอียด |
-|:---|:---:|:---|
-| [project1](https://github.com/68219010007-blip/project1) | JavaScript | [อธิบายสั้น ๆ] |
-| [website](https://github.com/68219010007-blip/website) | HTML | [อธิบายสั้น ๆ] |
-| [thitikarn007](https://github.com/68219010007-blip/thitikarn007) | HTML | [อธิบายสั้น ๆ] |
-| [Project_Smile001](https://github.com/68219010007-blip/Project_Smile001) | HTML | [อธิบายสั้น ๆ] |
+
  
 ## เกียรติบัตร · Certificates
  
-| ชื่อเกียรติบัตร | หน่วยงาน | ปี | หลักฐาน |
-|:---|:---|:---:|:---:|
-| [ชื่อเกียรติบัตร] | [หน่วยงาน] | [ปี] | [เปิดดู](certificates/cert1.jpg) |
-| [ชื่อเกียรติบัตร] | [หน่วยงาน] | [ปี] | [เปิดดู](certificates/cert2.jpg) |
+| เกียรติบัตร |
+|:---|
+| [เปิดดู](<img width="485" height="685" alt="Screenshot 2026-12-23 100917" src="https://github.com/user-attachments/assets/263a984d-d031-440e-9a9f-3e5e534024f0" />) |
+| [เปิดดู](<img width="979" height="760" alt="IMG_1247" src="https://github.com/user-attachments/assets/0db90a65-4bcf-4458-b06a-1bc40bacf41e" />) |
+| [เปิดดู](<img width="985" height="759" alt="IMG_1245" src="https://github.com/user-attachments/assets/f7e61cc6-09fa-4828-afb9-a4147f8f5c2a" />) |
  
-## กิจกรรม · Activities
- 
-- [ชื่อกิจกรรม] – [หน้าที่ของคุณ] ([ปี])
+
  
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=1F3A5F&height=4&section=footer" width="100%" alt="" />
