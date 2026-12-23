@@ -6,8 +6,7 @@
   ประเทศไทย &nbsp;|&nbsp; <a href="mailto:68219010007@kbtc.ac.th">68219010007@kbtc.ac.th</a> &nbsp;|&nbsp; <a href="https://github.com/68219010007-blip">GitHub</a>
 </p>
  
-## ข้อมูลโดยสรุป · Profile
- 
+
 นักศึกษาที่สนใจด้านการเขียนโปรแกรมและการพัฒนาเว็บไซต์ มีผลงานฝึกปฏิบัติด้วย HTML และ JavaScript มุ่งมั่นพัฒนาทักษะอย่างต่อเนื่องเพื่อนำไปใช้ในการทำงานจริง
  
 ## การศึกษา · Education
@@ -26,21 +25,15 @@
   <img src="https://img.shields.io/badge/HTML-1F3A5F?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
   <img src="https://img.shields.io/badge/Git-1F3A5F?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
- 
-**ทักษะการทำงาน:** การทำงานเป็นทีม · การสื่อสาร · การแก้ปัญหา · ความรับผิดชอบ
- 
-**ภาษา:** ไทย (ภาษาแม่) · อังกฤษ ([ระดับ])
- 
 
  
 ## เกียรติบัตร · Certificates
  
-| เกียรติบัตร |
-|:---|
-| [เปิดดู](<img width="485" height="685" alt="Screenshot 2026-12-23 100917" src="https://github.com/user-attachments/assets/263a984d-d031-440e-9a9f-3e5e534024f0" />) |
-| [เปิดดู](<img width="979" height="760" alt="IMG_1247" src="https://github.com/user-attachments/assets/0db90a65-4bcf-4458-b06a-1bc40bacf41e" />) |
-| [เปิดดู](<img width="985" height="759" alt="IMG_1245" src="https://github.com/user-attachments/assets/f7e61cc6-09fa-4828-afb9-a4147f8f5c2a" />) |
- 
+| ชื่อเกียรติบัตร | หน่วยงาน | วันที่ | หลักฐาน |
+|:---|:---|:---:|:---:|
+| Google AI Essentials (5 หลักสูตร) | Google · Coursera | 18 ก.ย. 2568 | [ตรวจสอบ](https://coursera.org/verify/specialization/8ZKEQ7N3N25D) |
+| สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร | มูลนิธิเพื่อการพัฒนาดิจิทัล · ATSI · Triangle Soft · Microsoft | 25 ก.ค. 2569 | [เปิดดู](certificates/cert2.jpg) |
+| Introduction to AI | Google · Coursera | 18 ก.ย. 2568 | [ตรวจสอบ](https://coursera.org/verify/6TKPFDEKGH4X) |
 
  
 <p align="center">
