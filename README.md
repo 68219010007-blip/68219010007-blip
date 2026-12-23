@@ -1,42 +1,53 @@
-Thitikarn Somkaew
-
-ประวัติย่อ (Resume) · นักศึกษาผู้สนใจด้านการพัฒนาโปรแกรมและเว็บไซต์
-
-ประเทศไทย · 68219010007@kbtc.ac.th · GitHub
-
-Show Image
-
-ข้อมูลโดยสรุป (Profile)
-
-นักศึกษาที่สนใจด้านการเขียนโปรแกรมและการพัฒนาเว็บไซต์ มีผลงานฝึกปฏิบัติด้วย HTML และ JavaScript บน GitHub มุ่งมั่นพัฒนาทักษะอย่างต่อเนื่องเพื่อนำไปใช้ในการทำงานจริง
-
-การศึกษา (Education)
-ปีการศึกษา	สถานศึกษา	ระดับชั้น / สาขาวิชา
-[ปีที่เริ่ม] – ปัจจุบัน	[ชื่อสถานศึกษา]	[ระดับชั้น และสาขาวิชา]
-ทักษะ (Skills)
-<p align="left"> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /> </p>
-ด้าน	รายละเอียด
-ภาษาโปรแกรม	Python, C++, PHP, JavaScript
-การพัฒนาเว็บ	HTML
-เครื่องมือ	Visual Studio Code, Git, GitHub
-ภาษา	ไทย (ภาษาแม่), อังกฤษ ([ระดับ])
-ผลงาน (Projects)
-โครงการ	เทคโนโลยี	รายละเอียด
-project1	JavaScript	[อธิบายสั้น ๆ ว่าโปรแกรมทำอะไร]
-website	HTML	[อธิบายสั้น ๆ]
-thitikarn007	HTML	[อธิบายสั้น ๆ]
-Project_Smile001	HTML	[อธิบายสั้น ๆ]
-Project_Smile01	HTML	[อธิบายสั้น ๆ]
-เกียรติบัตร (Certificates)
-ลำดับ	ชื่อเกียรติบัตร	หน่วยงานที่มอบ	ปี	หลักฐาน
-1	[ชื่อเกียรติบัตร]	[หน่วยงาน]	[ปี]	ดูเกียรติบัตร
-2	[ชื่อเกียรติบัตร]	[หน่วยงาน]	[ปี]	ดูเกียรติบัตร
-3	[ชื่อเกียรติบัตร]	[หน่วยงาน]	[ปี]	ดูเกียรติบัตร
-<!-- ถ้าต้องการให้รูปเกียรติบัตรแสดงบนหน้าโปรไฟล์ ให้อัปโหลดรูปก่อน แล้วย้ายบรรทัดด้านล่างออกมาไว้นอกเครื่องหมายคอมเมนต์ <p align="center"> <img src="certificates/cert1.jpg" width="32%" alt="เกียรติบัตร 1"> <img src="certificates/cert2.jpg" width="32%" alt="เกียรติบัตร 2"> <img src="certificates/cert3.jpg" width="32%" alt="เกียรติบัตร 3"> </p> -->
-กิจกรรมและประสบการณ์ (Activities)
-[ชื่อกิจกรรม / การแข่งขัน / การฝึกอบรม] – [หน้าที่ของคุณ] ([ปี])
-<div align="center"> <sub>Profile maintained by Thitikarn Somkaew</sub> </div>
-
-Show Image
-
-Show Image
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=1F3A5F&height=150&section=header&text=Thitikarn%20Somkaew&fontColor=FFFFFF&fontSize=40&fontAlignY=42&desc=Aspiring%20Software%20Developer&descSize=17&descAlignY=70" width="100%" alt="Thitikarn Somkaew" />
+</p>
+ 
+<p align="center">
+  ประเทศไทย &nbsp;|&nbsp; <a href="mailto:68219010007@kbtc.ac.th">68219010007@kbtc.ac.th</a> &nbsp;|&nbsp; <a href="https://github.com/68219010007-blip">GitHub</a>
+</p>
+ 
+## ข้อมูลโดยสรุป · Profile
+ 
+นักศึกษาที่สนใจด้านการเขียนโปรแกรมและการพัฒนาเว็บไซต์ มีผลงานฝึกปฏิบัติด้วย HTML และ JavaScript มุ่งมั่นพัฒนาทักษะอย่างต่อเนื่องเพื่อนำไปใช้ในการทำงานจริง
+ 
+## การศึกษา · Education
+ 
+| ปีการศึกษา | สถานศึกษา | ระดับชั้น / สาขาวิชา |
+|:---:|:---|:---|
+| [ปีที่เริ่ม] – ปัจจุบัน | [ชื่อสถานศึกษา] | [ระดับชั้น / สาขาวิชา] |
+ 
+## ทักษะ · Skills
+ 
+<p>
+  <img src="https://img.shields.io/badge/Python-1F3A5F?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-1F3A5F?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/PHP-1F3A5F?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript-1F3A5F?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML-1F3A5F?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/Git-1F3A5F?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+ 
+## ผลงาน · Projects
+ 
+| โครงการ | เทคโนโลยี | รายละเอียด |
+|:---|:---:|:---|
+| [project1](https://github.com/68219010007-blip/project1) | JavaScript | [อธิบายสั้น ๆ] |
+| [website](https://github.com/68219010007-blip/website) | HTML | [อธิบายสั้น ๆ] |
+| [thitikarn007](https://github.com/68219010007-blip/thitikarn007) | HTML | [อธิบายสั้น ๆ] |
+| [Project_Smile001](https://github.com/68219010007-blip/Project_Smile001) | HTML | [อธิบายสั้น ๆ] |
+ 
+## เกียรติบัตร · Certificates
+ 
+| ชื่อเกียรติบัตร | หน่วยงาน | ปี | หลักฐาน |
+|:---|:---|:---:|:---:|
+| [ชื่อเกียรติบัตร] | [หน่วยงาน] | [ปี] | [เปิดดู](certificates/cert1.jpg) |
+| [ชื่อเกียรติบัตร] | [หน่วยงาน] | [ปี] | [เปิดดู](certificates/cert2.jpg) |
+ 
+## กิจกรรม · Activities
+ 
+- [ชื่อกิจกรรม] – [หน้าที่ของคุณ] ([ปี])
+ 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=1F3A5F&height=4&section=footer" width="100%" alt="" />
+</p>
+ 
