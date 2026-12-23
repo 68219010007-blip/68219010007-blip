@@ -3,11 +3,9 @@
 </p>
  
 <p align="center">
-  ประเทศไทย &nbsp;|&nbsp; <a href="mailto:68219010007@kbtc.ac.th">68219010007@kbtc.ac.th</a> &nbsp;|&nbsp; <a href="https://github.com/68219010007-blip">GitHub</a>
+ &nbsp;|&nbsp; <a href="mailto:68219010007@kbtc.ac.th">68219010007@kbtc.ac.th</a> &nbsp;|&nbsp; <a href="https://github.com/68219010007-blip">GitHub</a>
 </p>
  
-
-นักศึกษาที่สนใจด้านการเขียนโปรแกรมและการพัฒนาเว็บไซต์ มีผลงานฝึกปฏิบัติด้วย HTML และ JavaScript มุ่งมั่นพัฒนาทักษะอย่างต่อเนื่องเพื่อนำไปใช้ในการทำงานจริง
  
 ## การศึกษา · Education
  
