@@ -30,7 +30,7 @@
 | ชื่อเกียรติบัตร | หน่วยงาน | วันที่ | หลักฐาน |
 |:---|:---|:---:|:---:|
 | Google AI Essentials (5 หลักสูตร) | Google · Coursera | 18 ก.ย. 2568 | [ตรวจสอบ](https://coursera.org/verify/specialization/8ZKEQ7N3N25D) |
-| สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร | มูลนิธิเพื่อการพัฒนาดิจิทัล · ATSI · Triangle Soft · Microsoft | 25 ก.ค. 2569 |[ตรวจสอบ](https://ddf-academy.com/verify/cert/68efb5411724410abb046c520cf325b8) |
+| สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร | มูลนิธิเพื่อการพัฒนาดิจิทัล · ATSI · Triangle Soft · Microsoft | 25 ก.ค. 2569 |[ตรวจสอบ](https://github.com/68219010007-blip/68219010007-blip/blob/main/cert2.jpg) |
 | Introduction to AI | Google · Coursera | 18 ก.ย. 2568 | [ตรวจสอบ](https://coursera.org/verify/6TKPFDEKGH4X) |
 
  
